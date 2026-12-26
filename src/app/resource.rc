@@ -1,0 +1,32 @@
+#include <windows.h>
+
+1 RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,1,0,0
+ PRODUCTVERSION 1,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "WRCG Standalone Trainer"
+            VALUE "FileDescription", "WRC Generations Timer Trainer / WRC Generations 生涯计时修改器"
+            VALUE "FileVersion", "1.1.0.0"
+            VALUE "InternalName", "WRCG_Timer_Trainer"
+            VALUE "LegalCopyright", "Offline Single-Player Career Use Only"
+            VALUE "OriginalFilename", "WRC Generations Timer Trainer.exe"
+            VALUE "ProductName", "WRC Generations Timer Trainer"
+            VALUE "ProductVersion", "1.1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

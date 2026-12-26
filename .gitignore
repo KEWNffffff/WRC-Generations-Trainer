@@ -1,0 +1,15 @@
+# Build artifacts and compiled binaries (release executables are published via GitHub Releases)
+build/
+*.exe
+*.res
+*.o
+*.obj
+*.pdb
+*.log
+
+# IDE / OS files
+.vscode/
+.vs/
+*.user
+Thumbs.db
+.DS_Store
