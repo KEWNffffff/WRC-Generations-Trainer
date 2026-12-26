@@ -24,7 +24,7 @@ Standalone stage timer trainer for **WRC Generations** (`WRCG.exe`, x64) — off
 
 ### How to Use
 
-1. **Download**: Download `WRC Generations Timer Trainer.exe` from the [Releases](../../releases) page. No installation is needed, and it does **not** need to be placed inside the game directory.
+1. **Download**: Download `WRC Generations Timer Trainer.exe` from the [Releases](https://github.com/KEWNffffff/WRC-Generations-Trainer/releases) page. No installation is needed, and it does **not** need to be placed inside the game directory.
 2. **Launch the Game**: Start **WRC Generations** (`WRCG.exe`) and enter a single-player / offline career stage.
 3. **Run the Trainer**: Double-click `WRC Generations Timer Trainer.exe` (you can start it before or after launching the game — it automatically polls for `WRCG.exe`).
    - *Tip*: If the status banner reports access denied, right-click the `.exe` and select **Run as Administrator**.
@@ -75,7 +75,7 @@ Requires Windows 10/11 (x64) with MinGW-w64 (`g++` with C++17 support and `windr
 
 ### 使用步骤
 
-1. **下载程序**：前往本仓库的 [Releases](../../releases) 页面下载 `WRC Generations Timer Trainer.exe`（绿色单文件，无需安装，也不必放入游戏目录）。
+1. **下载程序**：前往本仓库的 [Releases](https://github.com/KEWNffffff/WRC-Generations-Trainer/releases) 页面下载 `WRC Generations Timer Trainer.exe`（绿色单文件，无需安装，也不必放入游戏目录）。
 2. **启动游戏**：运行 **WRC Generations**（`WRCG.exe`）并进入单人生涯/离线赛段。
 3. **运行修改器**：双击运行 `WRC Generations Timer Trainer.exe`（先开游戏或先开修改器均可，程序会自动检测并连接 `WRCG.exe`）。
    - *提示*：如果界面提示“无法打开游戏进程”，请右键该 `.exe` 选择 **以管理员身份运行**。
